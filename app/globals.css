@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #191919;
+  --color-body: #454545;
+  --color-rule: #dadada;
+  --color-accent: #A4133C;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: Arial, Helvetica, sans-serif;
+}
+
+@layer components {
+  .section-title {
+    @apply text-sm font-semibold tracking-[0.14em] text-accent uppercase;
+  }
+}
