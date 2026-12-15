@@ -13,7 +13,7 @@ export default function Page() {
           <ol className="mt-7 flex flex-col gap-9">
             <Project title="eval-task-review" href="https://github.com/dreamvasu/eval-task-review" label="View on GitHub">An agent skill that reviews coding evaluation tasks for defects that let a solver pass without the skill, or make a correct solution fail. It checks the brief, the environment, the verifier and the reference solution.</Project>
             <Project title="Fixing a flight analyst agent" href="https://tourmaline-pegasus-77a40b.netlify.app" label="Open the console">A data analyst agent dropped from 6 of 6 to 2 of 6 on its evals after a playbook update. I traced each wrong answer to the rule behind it and fixed four rules to get back to 6 of 6 with no regressions.</Project>
-            <Project title="Calibra">A multi-tenant Django platform for calibration laboratories, covering service requests, measurement uncertainty budgets and signed certificates. I was the architect.</Project>
+            <Project title="Calibra">A multi-tenant Django platform for calibration laboratories, covering service requests, measurement uncertainty budgets and signed certificates, with a separate PostgreSQL schema for each lab. I was the architect.</Project>
           </ol>
         </section>
         <section aria-labelledby="elsewhere" className="mt-11 border-t border-rule py-8">
