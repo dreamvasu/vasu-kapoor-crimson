@@ -5,7 +5,7 @@ export default function Page() {
     <div className="mx-auto max-w-3xl px-6 sm:px-10">
       <header className="border-b border-rule pt-14 pb-10 sm:pt-20 sm:pb-12">
         <h1 className="font-serif text-6xl leading-none tracking-[-0.055em] sm:text-8xl">Vasu Kapoor</h1>
-        <p className="mt-6 max-w-xl text-lg leading-relaxed text-body sm:text-xl">Software engineer. I build and review coding evaluation tasks for AI training.</p>
+        <p className="mt-6 max-w-xl text-lg leading-relaxed text-body sm:text-xl">Software engineer, AI reviewer and evaluator. I use Docker and Terminal-Bench to build and review coding evaluation tasks for AI training.</p>
       </header>
       <main>
         <section aria-labelledby="work" className="pt-10">

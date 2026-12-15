@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Vasu Kapoor',
-  description: 'Software engineer. I build and review coding evaluation tasks for AI training.',
+  description: 'Software engineer, AI reviewer and evaluator. I use Docker and Terminal-Bench to build and review coding evaluation tasks for AI training.',
 }
 
 export const viewport: Viewport = { colorScheme: 'light', themeColor: '#ffffff' }
